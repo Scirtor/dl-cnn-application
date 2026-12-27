@@ -1,0 +1,15 @@
+# raw and derived datasets (see README for where to put them)
+data/
+
+# original model copies kept locally
+models/original_supplied/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# report contains names and student IDs
+DLC_A2_NightShift_report.*
