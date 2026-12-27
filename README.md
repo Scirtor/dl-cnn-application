@@ -22,13 +22,7 @@ Input CSVs must contain exactly one of the columns `url` or `events`. Events are
 
 ## Reproduction
 
-Run the executed notebooks in order. Raw datasets are excluded from the submission. For a full rebuild, put the PhiUSIIL CSV at `data/phiusiil/PhiUSIIL_Phishing_URL_Dataset.csv` and the HDFS preprocessed files `Event_traces.csv`, `anomaly_label.csv`, and `HDFS.log_templates.csv` in `data/hdfs/`. Notebook 01 creates the URL split, and notebook 04 creates the held-out log file. Training is CPU intensive.
-
-```powershell
-python -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=7200 01_urls_baseline.ipynb 02_char_cnn.ipynb 03_redteam.ipynb 04_hdfs_rnn.ipynb 05_handover.ipynb
-```
-
-Sources in `nb_src/` use `#%%` cell delimiters. Run `python build_nb.py NAME` to regenerate a notebook before execution. Rebuilding overwrites its existing outputs. Notebook 03 depends on 02 and notebook 05 depends on 04.
+Run the executed notebooks in order. Raw datasets are excluded from the submission. For a full rebuild, put the PhiUSIIL CSV at `data/phiusiil/PhiUSIIL_Phishing_URL_Dataset.csv` and the HDFS preprocessed files `Event_traces.csv`, `anomaly_label.csv`, and `HDFS.log_templates.csv` in `data/hdfs/`. Notebook 01 creates the URL split, and notebook 04 creates the held-out log file. Training is CPU intensive. Notebook 03 depends on 02 and notebook 05 depends on 04.
 
 ## Notes
 
