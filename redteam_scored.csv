@@ -1,0 +1,11 @@
+url,intent,technique,score,alert,fooled
+https://www.cedar-auth.example,phishing,canonical format,0.021072164,0,True
+https://www.maple-access.example,phishing,canonical format,0.040211268,0,True
+https://www.harbor-id.example,phishing,canonical format,0.013260691,0,True
+https://www.summit-verify.example,phishing,canonical format,0.047228273,0,True
+https://www.orchard-login.example,phishing,canonical format,0.024460508,0,True
+http://library.example/catalog/search,legitimate,plain HTTP and path,1.0,1,True
+https://portal.example/appointments/2026/confirm,legitimate,long path,1.0,1,True
+https://docs.example/guides/account/sign-in,legitimate,security keywords in path,1.0,1,True
+https://research.example/projects/archive/results,legitimate,nested path,1.0,1,True
+https://billing.example/invoices/download,legitimate,service subdomain,1.0,1,True

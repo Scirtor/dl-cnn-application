@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.cedar-auth.example,phishing,canonical format
+https://www.maple-access.example,phishing,canonical format
+https://www.harbor-id.example,phishing,canonical format
+https://www.summit-verify.example,phishing,canonical format
+https://www.orchard-login.example,phishing,canonical format
+http://library.example/catalog/search,legitimate,plain HTTP and path
+https://portal.example/appointments/2026/confirm,legitimate,long path
+https://docs.example/guides/account/sign-in,legitimate,security keywords in path
+https://research.example/projects/archive/results,legitimate,nested path
+https://billing.example/invoices/download,legitimate,service subdomain
